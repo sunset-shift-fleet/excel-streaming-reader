@@ -203,11 +203,11 @@ public class StreamingWorkbookReader implements Iterable<Sheet>, AutoCloseable {
         }
         tmp.delete();
       }
-      if(sst instanceof BufferedStringsTable) {
+      if(sst instanceof BufferedStringsTable table) {
         if(log.isDebugEnabled()) {
           log.debug("Deleting sst cache file [" + this.sstCache.getAbsolutePath() + "]");
         }
-        ((BufferedStringsTable) sst).close();
+        table.close();
         sstCache.delete();
       }
     }

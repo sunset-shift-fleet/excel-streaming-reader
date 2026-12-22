@@ -215,7 +215,7 @@ public class StreamingReader implements Iterable<Row>, AutoCloseable {
     }
 
     /**
-     * <h1>!!! This option is experimental !!!</h1>
+     * <p><strong>!!! This option is experimental !!!</strong></p>
      *
      * Set the size of the Shared Strings Table cache. This option exists to accommodate
      * extremely large workbooks with millions of unique strings. Normally the SST is entirely
